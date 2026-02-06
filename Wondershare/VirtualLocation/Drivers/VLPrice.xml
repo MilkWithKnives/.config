@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<PriceList>
+		<OSType type="win">
+			<Channel name="SEO">
+				<Language lang="ENG" pid="5763">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="DEU" pid="5779">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>
+				</Language>
+				<Language lang="ESP" pid="5786">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="PTG" pid="5777">
+					<MonthlyPrice>41,99</MonthlyPrice>
+					<QuarterlyUnitPrice>27,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>82,99</QuarterlyPrice>
+					<AnnualUnitPrice>13,83</AnnualUnitPrice>
+					<AnnualPrice>165,99</AnnualPrice>	  
+				</Language>
+				<Language lang="FRA" pid="5780">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>	  
+				</Language>
+				<Language lang="NLD" pid="5778">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ITA" pid="5782">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ARA" pid="5781">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="JPN" pid="5783">
+					<MonthlyPrice>1499</MonthlyPrice>
+					<QuarterlyUnitPrice>1000</QuarterlyUnitPrice>
+					<QuarterlyPrice>2999</QuarterlyPrice>
+					<AnnualUnitPrice>500</AnnualUnitPrice>
+					<AnnualPrice>5999</AnnualPrice>	  
+				</Language>
+				<Language lang="KOR" pid="7385">
+					<MonthlyPrice>11,900</MonthlyPrice>
+					<QuarterlyUnitPrice>7966</QuarterlyUnitPrice>
+					<QuarterlyPrice>23,900</QuarterlyPrice>
+					<AnnualUnitPrice>5908</AnnualUnitPrice>
+					<AnnualPrice>70,900</AnnualPrice>	  
+				</Language>
+			</Channel>
+			<Channel name="PPC">
+				<Language lang="ENG" pid="5785">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="DEU" pid="5787">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>
+				</Language>
+				<Language lang="ESP" pid="5791">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="PTG" pid="5790">
+					<MonthlyPrice>41,99</MonthlyPrice>
+					<QuarterlyUnitPrice>27,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>82,99</QuarterlyPrice>
+					<AnnualUnitPrice>13,83</AnnualUnitPrice>
+					<AnnualPrice>165,99</AnnualPrice>	  
+				</Language>
+				<Language lang="FRA" pid="5788">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ITA" pid="5789">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>3,33</AnnualUnitPrice>
+					<AnnualPrice>39,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ARA" pid="13590">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="JPN" pid="13879">
+					<MonthlyPrice>1499</MonthlyPrice>
+					<QuarterlyUnitPrice>1000</QuarterlyUnitPrice>
+					<QuarterlyPrice>2999</QuarterlyPrice>
+					<AnnualUnitPrice>500</AnnualUnitPrice>
+					<AnnualPrice>5999</AnnualPrice>	  
+				</Language>
+			</Channel>
+		</OSType>
+		<OSType type="mac">
+			<Channel name="SEO">
+				<Language lang="ENG" pid="7585">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="DEU" pid="7752">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>
+				</Language>
+				<Language lang="ESP" pid="7764">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>4.99</AnnualUnitPrice>
+					<AnnualPrice>59.95</AnnualPrice>	  
+				</Language>
+				<Language lang="PTG" pid="7745">
+					<MonthlyPrice>49,99</MonthlyPrice>
+					<QuarterlyUnitPrice>33,33</QuarterlyUnitPrice>
+					<QuarterlyPrice>99,99</QuarterlyPrice>
+					<AnnualUnitPrice>24,99</AnnualUnitPrice>
+					<AnnualPrice>299,99</AnnualPrice>	  
+				</Language>
+				<Language lang="FRA" pid="7754">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>	  
+				</Language>
+				<Language lang="NLD" pid="7753">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ITA" pid="7746">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ARA" pid="7747">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>4.99</AnnualUnitPrice>
+					<AnnualPrice>59.95</AnnualPrice>	  
+				</Language>
+				<Language lang="JPN" pid="7750">
+					<MonthlyPrice>1499</MonthlyPrice>
+					<QuarterlyUnitPrice>1000</QuarterlyUnitPrice>
+					<QuarterlyPrice>2999</QuarterlyPrice>
+					<AnnualUnitPrice>500</AnnualUnitPrice>
+					<AnnualPrice>5999</AnnualPrice>	  
+				</Language>
+				<Language lang="KOR" pid="7751">
+					<MonthlyPrice>11,900</MonthlyPrice>
+					<QuarterlyUnitPrice>7966</QuarterlyUnitPrice>
+					<QuarterlyPrice>23,900</QuarterlyPrice>
+					<AnnualUnitPrice>5908</AnnualUnitPrice>
+					<AnnualPrice>70,900</AnnualPrice>	  
+				</Language>
+			</Channel>
+			<Channel name="PPC">
+				<Language lang="ENG" pid="7770">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>3.33</AnnualUnitPrice>
+					<AnnualPrice>39.95</AnnualPrice>	  
+				</Language>
+				<Language lang="DEU" pid="7767">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>
+				</Language>
+				<Language lang="ESP" pid="7765">
+					<MonthlyPrice>9.95</MonthlyPrice>
+					<QuarterlyUnitPrice>6.65</QuarterlyUnitPrice>
+					<QuarterlyPrice>19.95</QuarterlyPrice>
+					<AnnualUnitPrice>4.99</AnnualUnitPrice>
+					<AnnualPrice>59.95</AnnualPrice>	  
+				</Language>
+				<Language lang="PTG" pid="7766">
+					<MonthlyPrice>49,99</MonthlyPrice>
+					<QuarterlyUnitPrice>33,33</QuarterlyUnitPrice>
+					<QuarterlyPrice>99,99</QuarterlyPrice>
+					<AnnualUnitPrice>24,99</AnnualUnitPrice>
+					<AnnualPrice>299,99</AnnualPrice>	  
+				</Language>
+				<Language lang="FRA" pid="7768">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>	  
+				</Language>
+				<Language lang="ITA" pid="7769">
+					<MonthlyPrice>9,99</MonthlyPrice>
+					<QuarterlyUnitPrice>6,66</QuarterlyUnitPrice>
+					<QuarterlyPrice>19,99</QuarterlyPrice>
+					<AnnualUnitPrice>4,99</AnnualUnitPrice>
+					<AnnualPrice>59,99</AnnualPrice>	  
+				</Language>
+				<Language lang="JPN" pid="13880">
+					<MonthlyPrice>1499</MonthlyPrice>
+					<QuarterlyUnitPrice>1000</QuarterlyUnitPrice>
+					<QuarterlyPrice>2999</QuarterlyPrice>
+					<AnnualUnitPrice>500</AnnualUnitPrice>
+					<AnnualPrice>5999</AnnualPrice>	  
+				</Language>
+			</Channel>
+		</OSType>
+	</PriceList>
+</config>

@@ -1,0 +1,100 @@
+
+start-at-login = true
+enable-normalization-flatten-containers = true
+enable-normalization-opposite-orientation-for-nested-containers = false
+on-focused-monitor-changed = [
+    'move-mouse monitor-lazy-center',
+    'exec-and-forget sketchybar --trigger aerospace_workspace_update'
+]
+after-startup-command = [
+    'exec-and-forget sketchybar --trigger aerospace_workspace_update',
+    'exec-and-forget sh -c "command -v borders >/dev/null && borders >/dev/null 2>&1 &"'
+]
+
+[mode.main.binding]
+    cmd-ctrl-alt-shift-enter = 'exec-and-forget open -n -a ghostty'
+
+    # Navigation (Hyper + WASD / gamer friendly)
+    cmd-ctrl-alt-shift-w = 'focus --boundaries-action wrap-around-the-workspace up'
+    cmd-ctrl-alt-shift-a = 'focus --boundaries-action wrap-around-the-workspace left'
+    cmd-ctrl-alt-shift-s = 'focus --boundaries-action wrap-around-the-workspace down'
+    cmd-ctrl-alt-shift-d = 'focus --boundaries-action wrap-around-the-workspace right'
+    cmd-ctrl-alt-shift-tab = ['workspace-back-and-forth', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-q = ['focus-monitor left', 'move-mouse monitor-lazy-center']
+    cmd-ctrl-alt-shift-e = ['focus-monitor right', 'move-mouse monitor-lazy-center']
+
+    # Move/swap windows (Hyper + HJKL / ., for monitors)
+    cmd-ctrl-alt-shift-h = ['swap left', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-j = ['swap down', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-k = ['swap up', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-l = ['swap right', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-comma = ['move-node-to-monitor prev --wrap-around --focus-follows-window', 'exec-and-forget sketchybar --trigger aerospace_workspace_update', 'move-mouse monitor-lazy-center']
+    cmd-ctrl-alt-shift-period = ['move-node-to-monitor next --wrap-around --focus-follows-window', 'exec-and-forget sketchybar --trigger aerospace_workspace_update', 'move-mouse monitor-lazy-center']
+
+    # Layout / state
+    cmd-ctrl-alt-shift-semicolon = 'join-with right'
+    cmd-ctrl-alt-shift-v = 'join-with down'
+    cmd-ctrl-alt-shift-z = 'layout v_accordion'
+    cmd-ctrl-alt-shift-x = 'layout h_accordion'
+    cmd-ctrl-alt-shift-c = 'layout tiles horizontal vertical'
+    cmd-ctrl-alt-shift-space = 'layout floating tiling'
+    cmd-ctrl-alt-shift-f = 'fullscreen'
+    cmd-ctrl-alt-shift-b = 'focus-back-and-forth'
+
+    # Workspaces (Hyper + number row)
+    cmd-ctrl-alt-shift-1 = ['workspace 1', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-2 = ['workspace 2', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-3 = ['workspace 3', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-4 = ['workspace 4', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-5 = ['workspace 5', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-6 = ['workspace 6', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-7 = ['workspace 7', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-8 = ['workspace 8', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-9 = ['workspace 9', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+    cmd-ctrl-alt-shift-0 = ['workspace 10', 'exec-and-forget sketchybar --trigger aerospace_workspace_update']
+
+    # Modes / maintenance
+    cmd-ctrl-alt-shift-g = 'mode move'
+    cmd-ctrl-alt-shift-t = 'mode resize'
+    cmd-ctrl-alt-shift-r = 'reload-config'
+
+[mode.move.binding]
+    a = 'move left'
+    s = 'move down'
+    w = 'move up'
+    d = 'move right'
+
+    1 = 'move-node-to-workspace 1'
+    2 = 'move-node-to-workspace 2'
+    3 = 'move-node-to-workspace 3'
+    4 = 'move-node-to-workspace 4'
+    5 = 'move-node-to-workspace 5'
+    6 = 'move-node-to-workspace 6'
+    7 = 'move-node-to-workspace 7'
+    8 = 'move-node-to-workspace 8'
+    9 = 'move-node-to-workspace 9'
+    0 = 'move-node-to-workspace 10'
+
+    enter = 'mode main'
+    esc = 'mode main'
+
+[mode.resize.binding]
+    a = 'resize width -50'
+    s = 'resize height +50'
+    w = 'resize height -50'
+    d = 'resize width +50'
+    enter = 'mode main'
+    esc = 'mode main'
+
+[workspace-to-monitor-force-assignment]
+    1 = 'main'
+    9 = 'P2720DC'
+    10 = 'built-in'
+
+[gaps]
+inner.horizontal = 5
+inner.vertical =   5
+outer.left =       5
+outer.bottom =     5
+outer.top =        5
+outer.right =      5

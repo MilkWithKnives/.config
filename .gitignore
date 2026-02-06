@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor/Swap
+*.swp
+*.swo
+*.tmp
+
+# Logs and caches
+*.log
+*.cache
+*.pyc
+__pycache__/
+
+# Node
+node_modules/
+
+# Temporary/Generated
+*.tmp
+*.bak
+*.old
+
+# OS/App specific junk
+Thumbs.db
